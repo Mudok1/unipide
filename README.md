@@ -6,7 +6,7 @@ App de pedidos anticipados para la cafetería del campus: el estudiante elige, p
 
 | Vista | Qué muestra |
 |---|---|
-| **Inicio** | Propuesta de valor, cómo funciona y metas del piloto |
+| **Inicio** | Propuesta de valor, cómo funciona y metas de la fase 2 |
 | **Estudiante** | La app dentro de un celular, con una prueba guiada de 6 pasos |
 | **Cafetería** | Tablero de pedidos por estado, menú con productos agotados y reporte de ventas |
 | **En vivo** | Las dos apps lado a lado, para presentar |
@@ -24,4 +24,4 @@ App de pedidos anticipados para la cafetería del campus: el estudiante elige, p
 
 ## Equipo
 
-Cristian Marín · Oscar Cadena · Francisco Miranda · Alejandro Mendivelso · Alejandra Chacón
+Cristian Marín · Oscar Cadena · Francisco Miranda · Alejandra Chacón

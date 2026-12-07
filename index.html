@@ -428,7 +428,7 @@ td.n,th.n{text-align:right}
     <div>
       <span class="eyebrow">🧪 Función experimental</span>
       <h2>Entrega en puntos del campus</h2>
-      <p>La diseñamos y la dejamos fuera del piloto: al ajustar el alcance después de la primera entrega, el piloto se concentró en pedidos para recoger y se eliminó la entrega con estudiantes repartidores. Queda lista para una siguiente versión, con el personal de la cafetería llevando el pedido a un punto fijo.</p>
+      <p>La diseñamos y la dejamos fuera del piloto: al ajustar el alcance después de la primera entrega, el proyecto se concentró en pedidos para recoger y se eliminó la entrega con estudiantes repartidores. Queda lista para una siguiente versión, con el personal de la cafetería llevando el pedido a un punto fijo.</p>
       <ul><li>Puntos fijos: biblioteca, edificios, plaza y entradas</li><li>Nuevo estado «En camino», con aviso al estudiante</li><li>Costo de entrega de $1.500, pagado por Bre-B</li><li>La cafetería la activa o la apaga desde su panel</li></ul>
       <button class="dark" data-a="domon">Probarla en la vista En vivo →</button>
     </div>
@@ -438,7 +438,7 @@ td.n,th.n{text-align:right}
   </div>
 
   <div class="pilot">
-    <div><span class="eyebrow" style="background:rgba(255,255,255,.1);color:var(--tk)">Piloto · 1 al 3 de diciembre</span><h2>Una cafetería, tres días, metas medibles.</h2><p>El piloto se hace con una cafetería concesionaria con contrato vigente. Si no se vincula a tiempo, se reemplaza por una prueba controlada con 30 voluntarios.</p></div>
+    <div><span class="eyebrow" style="background:rgba(255,255,255,.1);color:var(--tk)">Fase 2 · Próximos pasos</span><h2>Prueba con 30 voluntarios y piloto</h2><p>La siguiente fase pone a prueba el prototipo: primero con 30 estudiantes voluntarios y luego en un piloto con una cafetería concesionaria con contrato vigente. Estas son las metas con las que se medirá.</p></div>
     <div class="pnums">
       <div><b>50</b><span>usuarios registrados</span></div>
       <div><b>60</b><span>pedidos en tres días hábiles</span></div>
@@ -474,7 +474,7 @@ td.n,th.n{text-align:right}
 
 <footer class="foot-note">
   <span>Prototipo de demostración: menú, precios y pedidos son de prueba; los pagos no mueven dinero. Los datos se guardan solo en este navegador.</span>
-  <span>Equipo UniPide · Cristian Marín · Oscar Cadena · Francisco Miranda · Alejandro Mendivelso · Alejandra Chacón</span>
+  <span>Equipo UniPide · Cristian Marín · Oscar Cadena · Francisco Miranda · Alejandra Chacón</span>
 </footer>
 
 <div id="toast" class="toast" role="status" hidden></div>
@@ -504,7 +504,7 @@ const ESTN={recibido:'Recibido',preparando:'En preparación',listo:'Listo',camin
 const LLAVE='@cafepiloto',DESC=2000;
 const KEY='unipide-v2',UKEY='unipide-user-v2';
 const VIEWS=['inicio','estudiante','cafeteria','envivo'];
-const fresh=()=>({cupo:10,pausa:false,dom:false,seq:40,orders:[],off:{}});
+const fresh=()=>({cupo:7,pausa:false,dom:false,seq:40,orders:[],off:{}});
 const blankForm=()=>({nom:'',mail:'',hab:false});
 
 /* ---------- Utilidades ---------- */
